@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F4F6FA">
+  <meta name="description" content="Электронный дневник студента — удобное место для расписания, оценок, посещаемости и учебных заданий.">
+  <title>Электронный дневник студента — учёба под контролем</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="landing-page">
+  <header class="landing-nav">
+    <a class="landing-brand" href="index.html" aria-label="Электронный дневник — главная">
+      <span class="usicon">У</span><span>Студенческий дневник</span>
+    </a>
+    <nav class="landing-links" aria-label="Главная навигация">
+      <a href="#features">Возможности</a>
+      <a href="about_us.html">О проекте</a>
+    </nav>
+    <div class="landing-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Сменить тему">☾</button>
+      <a class="landing-btn secondary" href="login.html">Войти</a>
+      <a class="landing-btn primary" href="register.html">Регистрация</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="landing-hero">
+      <div class="hero-copy">
+        <span class="hero-kicker">ТВОЯ УЧЁБА — В ОДНОМ МЕСТЕ</span>
+        <h1>Управляй учёбой. <span>Достигай большего.</span></h1>
+        <p>Электронный дневник студента помогает следить за расписанием, оценками, посещаемостью и заданиями. Больше порядка в учёбе — больше времени на важное.</p>
+        <div class="hero-buttons">
+          <a class="landing-btn primary" href="register.html">Начать пользоваться&nbsp; →</a>
+          <a class="landing-btn secondary" href="about_us.html">Узнать о проекте</a>
+        </div>
+        <div class="hero-note"><span>✓</span> Удобный доступ к учебной информации с компьютера и телефона</div>
+      </div>
+
+      <div class="hero-visual" aria-label="Пример интерфейса электронного дневника">
+        <div class="preview-window">
+          <div class="preview-top"><div class="preview-dots"><i></i><i></i><i></i></div><span class="preview-label">STUDENT DASHBOARD</span></div>
+          <div class="preview-welcome"><small>ЛИЧНЫЙ КАБИНЕТ</small><h3>Добро пожаловать!</h3></div>
+          <div class="preview-stats">
+            <div class="preview-stat"><small>Средний балл</small><strong>4.6</strong><em>↑ Хороший результат</em></div>
+            <div class="preview-stat"><small>Посещаемость</small><strong>94%</strong><em>↑ Отлично</em></div>
+            <div class="preview-stat"><small>Задания</small><strong>3</strong><em>Нужно выполнить</em></div>
+          </div>
+          <div class="preview-bottom">
+            <div class="preview-panel"><h4>Расписание на сегодня</h4><div class="preview-lesson"><b>09:00</b><span>Высшая математика</span></div><div class="preview-lesson"><b>10:45</b><span>Программирование</span></div><div class="preview-lesson"><b>12:30</b><span>Базы данных</span></div></div>
+            <div class="preview-panel"><h4>Успеваемость</h4><strong style="font-size:22px">4.6 / 5</strong><div class="preview-bar"><span></span></div><p style="font-size:8px;color:var(--text-muted);margin-top:8px">Текущий семестр</p></div>
+          </div>
+        </div>
+        <div class="preview-float"><strong>+0.2</strong>Прогресс за семестр</div>
+      </div>
+    </section>
+
+    <section class="landing-section soft" id="features">
+      <div class="landing-inner">
+        <div class="section-heading"><small>ВСЁ ПОД РУКОЙ</small><h2>Учебный процесс — без хаоса</h2><p>Основные инструменты собраны в одном понятном интерфейсе, чтобы ты мог сосредоточиться на обучении.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon">▦</div><h3>Расписание занятий</h3><p>Быстро проверяй пары на день и планируй своё время заранее.</p></article>
+          <article class="feature-card"><div class="feature-icon">★</div><h3>Оценки и успеваемость</h3><p>Следи за результатами по предметам и своим учебным прогрессом.</p></article>
+          <article class="feature-card"><div class="feature-icon">✓</div><h3>Посещаемость</h3><p>Держи под контролем посещённые занятия и пропуски.</p></article>
+          <article class="feature-card"><div class="feature-icon">▧</div><h3>Учебные задания</h3><p>Не теряй сроки сдачи лабораторных, проектов и домашних работ.</p></article>
+          <article class="feature-card"><div class="feature-icon">▣</div><h3>Материалы</h3><p>Переходи к полезным учебным материалам в одном месте.</p></article>
+          <article class="feature-card"><div class="feature-icon">☾</div><h3>Удобный интерфейс</h3><p>Выбирай светлую или тёмную тему и пользуйся дневником на мобильном.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section">
+      <div class="landing-inner landing-cta"><div><h2>Готов сделать учёбу организованнее?</h2><p>Создай аккаунт и перейди в свой учебный кабинет.</p></div><a class="landing-btn" href="register.html">Создать аккаунт&nbsp; →</a></div>
+    </section>
+  </main>
+
+  <footer class="landing-footer"><span>© 2026 Студенческий дневник. Учись с комфортом.</span><a href="about_us.html">О проекте и команде</a></footer>
+  <script src="./main.js"></script>
+</body>
+</html>

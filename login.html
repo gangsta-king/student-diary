@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — Электронный дневник</title><link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<button class="icon-btn auth-theme" data-theme-toggle aria-label="Сменить тему">☾</button>
+<div class="form-page">
+  <aside class="form-aside">
+    <div class="aside-mark">УНИВЕРСИТЕТ · STUDENT PORTAL</div>
+    <div><h1>Ваша учёба — под контролем.</h1><p>Расписание, оценки, посещаемость и задания в одном личном кабинете.</p></div>
+    <div class="aside-foot">Электронный дневник студента · 2026</div>
+  </aside>
+  <main class="form-side">
+    <form class="form-card" id="login-form">
+      <div class="mobile-brand" style="display:block;color:var(--text-or-icon-prog);font-weight:800;font-size:11px;margin-bottom:20px">УНИВЕРСИТЕТ</div>
+      <h2>С возвращением!</h2><p class="form-subtitle">Войдите в личный кабинет студента.</p>
+      <div class="field"><label for="login-email">Электронная почта</label><input id="login-email" type="email" placeholder="student@example.com" autocomplete="email" required></div>
+      <div class="field"><label for="login-password">Пароль</label><input id="login-password" type="password" placeholder="Введите пароль" autocomplete="current-password" required></div>
+      <div class="form-row"><label class="check-label"><input type="checkbox"> Запомнить меня</label><a class="inline-link" href="#" onclick="alert('Обратитесь в деканат для восстановления доступа.');return false;">Забыли пароль?</a></div>
+      <p class="form-error" id="login-error" role="alert"></p>
+      <button class="primary-btn" type="submit">Войти в аккаунт</button>
+      <p class="form-bottom">Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+    </form>
+  </main>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>

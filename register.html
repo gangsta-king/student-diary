@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — Электронный дневник</title><link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<button class="icon-btn auth-theme" data-theme-toggle aria-label="Сменить тему">☾</button>
+<div class="form-page">
+  <aside class="form-aside">
+    <div class="aside-mark">УНИВЕРСИТЕТ · STUDENT PORTAL</div>
+    <div><h1>Начните управлять своей учёбой.</h1><p>Создайте аккаунт, чтобы следить за успеваемостью, расписанием и учебными задачами.</p></div>
+    <div class="aside-foot">Электронный дневник студента · 2026</div>
+  </aside>
+  <main class="form-side">
+    <form class="form-card" id="register-form">
+      <div class="mobile-brand" style="display:block;color:var(--text-or-icon-prog);font-weight:800;font-size:11px;margin-bottom:20px">УНИВЕРСИТЕТ</div>
+      <h2>Создать аккаунт</h2><p class="form-subtitle">Заполните данные студента для регистрации.</p>
+      <div class="field"><label for="full-name">ФИО</label><input id="full-name" type="text" placeholder="Например, Алина Ким" autocomplete="name" required></div>
+      <div class="field"><label for="register-email">Электронная почта</label><input id="register-email" type="email" placeholder="student@example.com" autocomplete="email" required></div>
+      <div class="field"><label for="student-group">Группа</label><input id="student-group" type="text" placeholder="Например, ИС-23" required></div>
+      <div class="field"><label for="register-password">Пароль</label><input id="register-password" type="password" placeholder="Минимум 8 символов" autocomplete="new-password" minlength="8" required></div>
+      <div class="field"><label for="confirm-password">Повторите пароль</label><input id="confirm-password" type="password" placeholder="Повторите пароль" autocomplete="new-password" required></div>
+      <div class="form-row"><label class="check-label"><input type="checkbox" required> Согласен(на) с правилами использования</label></div>
+      <p class="form-error" id="register-error" role="alert"></p>
+      <button class="primary-btn" type="submit">Зарегистрироваться</button>
+      <p class="form-bottom">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+    </form>
+  </main>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>

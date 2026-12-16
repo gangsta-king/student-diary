@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F4F6FA">
+  <title>Главная — Электронный дневник</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div>
+      <div class="brand">
+        <button class="usicon" aria-label="Университет">У</button>
+        <div class="desicon"><h2>Университет</h2><p>Личный кабинет</p></div>
+      </div>
+      <nav aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a class="active" href="dashboard.html"><span class="nav-icon">⌂</span>Главная</a></li>
+          <li><a href="#schedule"><span class="nav-icon">▦</span>Расписание</a></li>
+          <li><a href="#grades"><span class="nav-icon">▤</span>Мои оценки</a></li>
+          <li><a href="#attendance"><span class="nav-icon">✓</span>Посещаемость</a></li>
+          <li><a href="#tasks"><span class="nav-icon">▧</span>Задания</a></li>
+          <li><a href="#materials"><span class="nav-icon">▣</span>Материалы</a></li>
+          <li><a href="#settings"><span class="nav-icon">⚙</span>Настройки</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="sidebar-bottom">
+      <button class="useri profile-trigger" type="button" data-profile-toggle aria-haspopup="dialog" aria-expanded="false" aria-controls="profile-card">
+        <span class="avatar" data-user-initials>АК</span>
+        <span class="idi"><span class="profile-name" data-user-name>Алина Ким</span><span class="profile-group">ИС-23 · 2 курс</span></span>
+        <span class="profile-chevron" aria-hidden="true">⌃</span>
+      </button>
+      <button class="text-link" data-logout style="margin-top:14px;background:none;border:0">Выйти из аккаунта ↗</button>
+    </div>
+  </aside>
+  <div class="mobile-overlay"></div>
+  <div class="main-area">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" data-menu-toggle aria-label="Открыть меню">☰</button>
+      <div class="hello">
+        <h1>Добро пожаловать, <span data-user-name>Алина</span>!</h1>
+        <p>Вот что происходит в вашей учёбе сегодня.</p>
+      </div>
+      <div class="top-actions">
+        <span class="datetime" id="datetime"></span>
+        <button class="icon-btn" data-theme-toggle aria-label="Сменить тему">☾</button>
+        <button class="avatar top-avatar" type="button" data-profile-toggle aria-label="Открыть профиль">АК</button>
+      </div>
+    </header>
+    <main>
+      <section class="cards" aria-label="Краткая статистика">
+        <article class="card">
+          <div class="titlec"><button class="metric-icon">★</button><span>СРЕДНИЙ БАЛЛ</span></div>
+          <p class="metric-value">4.6 / 5</p><p class="metric-note good">↑ 0.2 за семестр</p>
+        </article>
+        <article class="card" id="attendance">
+          <div class="titlec"><button class="metric-icon green">✓</button><span>ПОСЕЩАЕМОСТЬ</span></div>
+          <p class="metric-value">94%</p><p class="metric-note good">2 пропуска за месяц</p>
+        </article>
+        <article class="card">
+          <div class="titlec"><button class="metric-icon orange">▧</button><span>ЗАДАНИЯ</span></div>
+          <p class="metric-value">3</p><p class="metric-note">1 нужно сдать сегодня</p>
+        </article>
+        <article class="card">
+          <div class="titlec"><button class="metric-icon red">◷</button><span>ДО ЭКЗАМЕНОВ</span></div>
+          <p class="metric-value">12 дней</p><p class="metric-note">Первая сессия скоро</p>
+        </article>
+      </section>
+      <div class="content-grid">
+        <div>
+          <section class="panel" id="schedule">
+            <div class="panel-head"><div><h2>Расписание на сегодня</h2><p>Вторник · 16 декабря</p></div><span class="badge">На сегодня</span></div>
+            <div class="lesson-list">
+              <article class="lesson"><span class="lesson-time">09:00 – 10:30</span><span class="lesson-line"></span><div><h3 class="lesson-name">Высшая математика</h3><p class="lesson-meta">Лекция · ауд. 304</p></div><span class="badge green">Завершено</span></article>
+              <article class="lesson current"><span class="lesson-time">10:45 – 12:15</span><span class="lesson-line"></span><div><h3 class="lesson-name">Программирование</h3><p class="lesson-meta">Практика · ауд. 218</p></div><span class="badge">Сейчас</span></article>
+              <article class="lesson"><span class="lesson-time">12:30 – 14:00</span><span class="lesson-line"></span><div><h3 class="lesson-name">Базы данных</h3><p class="lesson-meta">Лабораторная · ауд. 112</p></div><span class="badge orange">Далее</span></article>
+              <article class="lesson"><span class="lesson-time">14:15 – 15:45</span><span class="lesson-line"></span><div><h3 class="lesson-name">Английский язык</h3><p class="lesson-meta">Практика · ауд. 406</p></div><span class="badge orange">Далее</span></article>
+            </div>
+          </section>
+          <section class="panel" id="grades">
+            <div class="panel-head"><div><h2>Успеваемость по предметам</h2><p>Текущие оценки за осенний семестр</p></div><a class="text-link" href="#grades">Все оценки →</a></div>
+            <div class="grade-row"><span>Программирование</span><div class="progress"><span style="width:100%"></span></div><span class="grade-number">5.0</span></div>
+            <div class="grade-row"><span>Высшая математика</span><div class="progress"><span style="width:94%"></span></div><span class="grade-number">4.7</span></div>
+            <div class="grade-row"><span>Базы данных</span><div class="progress"><span style="width:90%"></span></div><span class="grade-number">4.5</span></div>
+            <div class="grade-row"><span>Английский язык</span><div class="progress"><span style="width:84%"></span></div><span class="grade-number">4.2</span></div>
+          </section>
+        </div>
+        <div class="right-column">
+          <section class="panel" id="tasks">
+            <div class="panel-head"><div><h2>Ближайшие задания</h2><p>Не забудьте сдать вовремя</p></div><a class="text-link" href="#tasks">Все →</a></div>
+            <div class="task-list">
+              <article class="task"><h3>Программирование</h3><p>Лабораторная работа №4</p><span class="badge red">Сегодня, 23:59</span></article>
+              <article class="task"><h3>История Кыргызстана</h3><p>Эссе: «Модернизация»</p><span class="badge orange">Завтра, 18:00</span></article>
+              <article class="task"><h3>Английский язык</h3><p>Unit 6 · Workbook</p><span class="badge">19 декабря</span></article>
+            </div>
+          </section>
+          <section class="panel" id="settings">
+            <div class="panel-head"><div><h2>Мой семестр</h2><p>Осенний семестр</p></div><span class="badge green">Активен</span></div>
+            <h3 style="font-size:14px">2 курс · Группа ИС-23</h3>
+            <div class="semester-info">
+              <div><small>До конца семестра</small><strong style="color:var(--text-or-icon-prog)">18 дней</strong></div>
+              <div><small>Куратор группы</small><strong>Иванова Е.А.</strong></div>
+            </div>
+            <div style="border-top:1px solid var(--border);margin-top:18px;padding-top:14px;display:flex;align-items:center;justify-content:space-between">
+              <span style="font-size:12px;color:var(--text-muted)">Тема оформления</span>
+              <button class="icon-btn" data-theme-toggle aria-label="Сменить тему">☾</button>
+            </div>
+          </section>
+          <section class="panel" id="materials">
+            <div class="panel-head"><div><h2>Материалы</h2><p>Полезные разделы</p></div></div>
+            <p style="font-size:12px;color:var(--text-muted)">Конспекты лекций, учебные материалы и методические указания будут доступны здесь.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<div class="profile-backdrop" data-profile-backdrop hidden></div>
+<section class="profile-card" id="profile-card" role="dialog" aria-modal="false" aria-labelledby="profile-title" aria-hidden="true" hidden>
+  <div class="profile-card-head">
+    <div class="profile-avatar" data-user-initials>АК</div>
+    <div class="profile-card-heading">
+      <h2 id="profile-title" data-profile-name>Алина Ким</h2>
+      <p>Студент · <span data-profile-group>ИС-23</span></p>
+    </div>
+    <button class="profile-close" type="button" data-profile-close aria-label="Закрыть профиль">×</button>
+  </div>
+  <div class="profile-details">
+    <div class="profile-detail"><span class="profile-detail-icon">✉</span><div><small>Электронная почта</small><strong data-profile-email>Не указана</strong></div></div>
+    <div class="profile-detail"><span class="profile-detail-icon">▤</span><div><small>Учебная группа</small><strong>ИС-23</strong></div></div>
+    <div class="profile-detail"><span class="profile-detail-icon">🎓</span><div><small>Курс обучения</small><strong>2 курс</strong></div></div>
+  </div>
+  <div class="profile-card-footer"><span class="profile-status-dot"></span> Аккаунт активен</div>
+  <button class="profile-logout" type="button" data-logout>Выйти из аккаунта <span>↗</span></button>
+</section>
+<script src="./main.js"></script>
+</body>
+</html>
