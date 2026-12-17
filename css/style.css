@@ -236,7 +236,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
 }
 
 /* Public landing page */
-.landing-page { overflow:hidden; }
+.landing-page {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
 .landing-nav { width:min(1160px,calc(100% - 48px)); margin:0 auto; min-height:82px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
 .landing-brand { display:flex; align-items:center; gap:12px; font-weight:800; font-size:16px; }
 .landing-brand .usicon { display:grid; place-items:center; }
