@@ -18,7 +18,7 @@
     --surface-soft:#F8FAFD;
     --text-main:#1F293D;
     --text-muted:#6E7D94;
-    --border:#E3E8F0;
+    --border:oklab(92.951% -0.00213 -0.01201);
     --shadow:0 8px 28px rgba(31,41,61,.06);
     --radius:16px;
     --black-mode-bg:#1F293D;
