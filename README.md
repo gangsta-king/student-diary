@@ -15,6 +15,10 @@
 
 > Пока не разобрался
 
+## Ссылка на видео
+
+[Google drive](https://drive.google.com/file/d/1IVGibI86WsIr7qrao3n4ExFXLy6L-Slj/view?usp=drive_link)
+
 ## Структура
 - `img/university-diary-favicon.svg` — svg икона сайта
 - `register.html` — регистрация
